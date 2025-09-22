@@ -1,0 +1,7 @@
+.todo-list-container {
+  display: flex;
+  justify-content: center;
+  width: 440px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
